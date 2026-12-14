@@ -1,0 +1,3 @@
+Kamera: Salon Kamerası
+Zaman: 20261213_121430
+Neden: Kamera paneline yetkisiz erişim denemesi
